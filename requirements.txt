@@ -1,0 +1,6 @@
+# Runtime dependencies
+pillow>=10.0.0
+pystray>=0.19.5
+
+# Build-only dependency (used by build.bat to create WallpaperManager.exe)
+pyinstaller>=6.0.0
