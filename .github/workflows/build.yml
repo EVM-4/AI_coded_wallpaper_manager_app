@@ -30,7 +30,7 @@ jobs:
 
       - name: Build WallpaperManager.exe
         run: |
-          python -m PyInstaller --noconfirm --clean --onefile --windowed --name WallpaperManager app.py
+          python -m PyInstaller --noconfirm --clean --onefile --windowed --version-file version_info.txt --name WallpaperManager app.py
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
