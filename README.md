@@ -1,5 +1,10 @@
 # Wallpaper Manager
 
+Note from the "developer":
+
+Hi user. As of 07/12/2026 Im trying to get this thing signed so you can download it. In 2023 I wrote some code to change the wallpaper of my laptop based on the time of day or with a general slideshow of pictures of my choice. However I wanted to turn it into an app which my friends could use. It is only until now when vibe coding took off that I revisited this project of mine. So all i I did was tell my idea to GPT. ask GPT to give me a prompt which i could tell anti gravity, and then let anti gravity do the rest. Once it made the product, Im just following gemini to get this thing signed and then free for anyone to download. Thats it from me. Anti gravity + Gemini will tell you the rest!
+
+
 A simple, offline Windows desktop utility that automatically changes your desktop wallpaper using either **Time of Day Mode** or **Slideshow Mode**.
 
 ## Features
