@@ -12,7 +12,7 @@ The file is legit - Here is the hash: sha256:10f7e507975bdbe25ce7097d1bcdab99077
 
 FYI this only works on Windows 
 
-## Code signing policy (For SignPath)
+## Code signing policy (For SignPath) - Not signed yet as of 07/12/2026
 
 Free code signing provided by [SignPath.io](https://signpath.io), certificate by [SignPath Foundation](https://signpath.org/).
 
